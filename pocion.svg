@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 270" role="img" aria-labelledby="nombre">
+  <title id="nombre">Frasco de poción dibujado con SVG</title>
+  <defs>
+    <path id="frasco"
+      d="M 90 54 H 150 V 94
+         C 150 111 207 127 207 178
+         C 207 228 168 253 120 253
+         C 72 253 33 228 33 178
+         C 33 127 90 111 90 94 Z"/>
+    <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7BDFFF" stop-opacity=".31"/>
+      <stop offset=".48" stop-color="#4762A7" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#B1EFFF" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="corcho" x1="0" y1=".3" x2=".9" y2=".75">
+      <stop stop-color="#FFE2A4"/>
+      <stop offset=".55" stop-color="#BE8158"/>
+      <stop offset="1" stop-color="#925072"/>
+    </linearGradient>
+    <clipPath id="interior">
+      <use href="#frasco"/>
+    </clipPath>
+  </defs>
+  <use href="#frasco" fill="url(#vidrio)"/>
+  <g id="liquido" clip-path="url(#interior)" fill="#A96AFF">
+    <path d="M 19 171 Q 68 144 119 165 Q 173 186 222 158 V 268 H 19 Z"/>
+    <path d="M 19 172 Q 68 143 119 165 Q 173 187 222 158"
+          fill="none" stroke="#F4E7FF" stroke-opacity=".72" stroke-width="2.6"/>
+    <path d="M 27 189 Q 71 164 120 189 Q 170 209 214 178
+             V 267 H 26 Z" fill="#1C2853" opacity=".22"/>
+    <path d="M 69 216 Q 121 232 175 213 Q 162 239 120 242
+             Q 83 238 69 216 Z" fill="#EAEFFF" opacity=".14"/>
+    <g id="burbujas" fill="none" stroke="#FFEFFF" stroke-opacity=".79" stroke-width="1.8">
+      <circle cx="76" cy="199" r="7"/>
+      <circle cx="151" cy="203" r="10"/>
+      <circle cx="173" cy="185" r="4"/>
+      <circle cx="93" cy="225" r="5"/>
+    </g>
+  </g>
+  <use href="#frasco" fill="none" stroke="#14253F" stroke-width="9"
+       stroke-linejoin="round"/>
+  <use href="#frasco" fill="none" stroke="#BDEAFF" stroke-width="3.6"
+       stroke-linejoin="round"/>
+  <g id="tapon">
+    <rect x="94" y="26" width="52" height="33" rx="7" fill="url(#corcho)"
+          stroke="#492C4B" stroke-width="4"/>
+    <path d="M 100 34 H 131 M 101 43 H 111 M 123 41 H 138 M 108 49 H 131"
+          fill="none" stroke="#FFF0B8" stroke-opacity=".48" stroke-width="2"
+          stroke-linecap="round"/>
+    <rect x="83" y="49" width="74" height="16" rx="6" fill="#7CB3E2"
+          stroke="#D6F4FF" stroke-width="2.7"/>
+    <path d="M 91 55 H 145" stroke="#E7FBFF" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 90 69 H 150 L 150 76 Q 120 84 90 76 Z" fill="#734E9A"
+          stroke="#D5ABFF" stroke-opacity=".6" stroke-width="1.6"/>
+  </g>
+  <g id="reflejos" fill="none" stroke="#E9FAFF" stroke-linecap="round">
+    <path d="M 45 173 Q 48 146 69 136 M 47 188 Q 48 199 55 209"
+          stroke-width="4.2" opacity=".9"/>
+    <path d="M 183 135 Q 195 152 196 168 M 168 228 Q 189 215 197 198"
+          stroke-width="2.4" opacity=".42"/>
+    <path d="M 100 84 V 103 Q 101 111 91 119" stroke-width="2.7" opacity=".55"/>
+    <path d="M 60 226 Q 93 250 140 244" stroke-width="1.5" opacity=".55"/>
+  </g>
+  <g id="emblema" transform="translate(120 187)">
+    <path d="M 0 -17 L 14 0 L 0 17 L -14 0 Z" fill="#F3ECFF"
+          stroke="#423469" stroke-width="2.2"/>
+    <path d="M 0 -10 L 6 0 L 0 10 L -6 0 Z" fill="#8A68BA"/>
+  </g>
+</svg>

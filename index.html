@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090c1c">
+  <title>El puente secreto · Code Tools Arcade</title>
+  <link rel="icon" href="pocion.svg">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="marca"><span>&lt;/&gt;</span> CODE TOOLS <b>ARCADE</b></div>
+      <h1>El puente secreto</h1>
+    </div>
+    <button id="reset" title="Reiniciar (R)">↻ Reiniciar</button>
+  </header>
+  <section aria-label="Ruinas del abismo">
+    <canvas width="390" height="240" aria-label="La poción está dos pasos a la derecha y uno arriba. El puente cruza por la fila central hacia el arco dorado."></canvas>
+    <div id="aviso" role="status"></div>
+  </section>
+  <div class="mandos">
+    <div class="pad" aria-label="Movimiento">
+      <button data-dir="arriba" aria-label="Arriba">▲</button>
+      <button data-dir="izquierda" aria-label="Izquierda">◀︎</button>
+      <button data-dir="abajo" aria-label="Abajo">▼</button>
+      <button data-dir="derecha" aria-label="Derecha">▶︎</button>
+    </div>
+    <div class="ayuda">Flechas o WASD para moverte<br>Espacio para usar · R para reiniciar</div>
+    <button id="usar">
+      <img src="pocion.svg" alt="">
+      <span>INVENTARIO<strong>Usar poción</strong><small id="cantidad"></small></span>
+    </button>
+  </div>
+  <footer>Movete con las flechas y tocá el inventario para usar la poción.</footer>
+</main>
+<script src="arte.js"></script>
+<script src="juego.js"></script>
+</body>
+</html>
