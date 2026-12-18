@@ -2,9 +2,7 @@
 
 Un frasco violeta, cinco baldosas y un portal al otro lado del abismo. Este minijuego muestra cómo usar el estado de un objeto y el tiempo transcurrido para decidir cuándo se puede cruzar un puente.
 
-<!-- Cuando la demo esté publicada y verificada, reemplazá URL_VERIFICADA y quitá el comentario.
-[![Jugar demo](jugar.svg)](URL_VERIFICADA)
--->
+[![Jugar demo](jugar.svg)](https://dantenico1087.github.io/code-tools-arcade-puente-secreto/)
 
 ## Cómo jugar
 
